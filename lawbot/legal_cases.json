@@ -1,0 +1,19 @@
+// legal_cases.json
+
+[
+    {
+        "case_id": "clc001",
+        "case_title": "Donoghue v Stevenson (1932)",
+        "case_summary": "This case established the modern concept of negligence. A woman fell ill after drinking ginger beer from an opaque bottle that contained the decomposed remains of a snail. The House of Lords held that the manufacturer owed a duty of care to the consumer, which was breached, causing the illness."
+    },
+    {
+        "case_id": "clc002",
+        "case_title": "Carlill v Carbolic Smoke Ball Co (1893)",
+        "case_summary": "This landmark case in English contract law addresses whether an advertisement can be considered a binding legal offer. The Carbolic Smoke Ball Company's advertisement promised a reward to anyone who used their product and still caught influenza. The court held that this specific advertisement was not mere puffery but a unilateral offer to the world, which could be accepted by anyone who performed the conditions."
+    },
+    {
+        "case_id": "clc003",
+        "case_title": "R v R (1991)",
+        "case_summary": "This case changed the law on marital rape in the UK. The House of Lords overturned a centuries-old legal principle that a husband could not be found guilty of raping his wife. The court ruled that the concept of irrevocable consent to sexual intercourse in marriage was no longer valid in modern society."
+    }
+]
